@@ -3,153 +3,153 @@
     "PPL": {
       "ticker": "PPL",
       "yahoo_ticker": "PPL.TO",
-      "current_price": 71.62000274658203,
+      "current_price": 71.70999908447266,
       "baseline_price": 54.43,
       "dividends_since_baseline": 3.6249999999999996,
-      "last_updated": "2026-12-17T18:45:10.749449"
+      "last_updated": "2026-12-17T22:37:02.641342"
     },
     "SHOP": {
       "ticker": "SHOP",
       "yahoo_ticker": "SHOP.TO",
-      "current_price": 240.11000061035156,
+      "current_price": 240.1699981689453,
       "baseline_price": 211.6,
       "dividends_since_baseline": 0.0,
-      "last_updated": "2026-12-17T18:45:11.632955"
+      "last_updated": "2026-12-17T22:37:03.419340"
     },
     "CSU": {
       "ticker": "CSU",
       "yahoo_ticker": "CSU.TO",
-      "current_price": 2817.260009765625,
+      "current_price": 2812.469970703125,
       "baseline_price": 4415.49,
       "dividends_since_baseline": 6.957,
-      "last_updated": "2026-12-17T18:45:12.716513"
+      "last_updated": "2026-12-17T22:37:04.294635"
     },
     "TOU": {
       "ticker": "TOU",
       "yahoo_ticker": "TOU.TO",
-      "current_price": 60.36000061035156,
+      "current_price": 60.33000183105469,
       "baseline_price": 60.06,
       "dividends_since_baseline": 2.775,
-      "last_updated": "2026-12-17T18:45:13.691788"
+      "last_updated": "2026-12-17T22:37:05.083258"
     },
     "AIF": {
       "ticker": "AIF",
       "yahoo_ticker": "AIF.TO",
-      "current_price": 50.47999954223633,
+      "current_price": 50.33000183105469,
       "baseline_price": 57.89,
       "dividends_since_baseline": 0.75,
-      "last_updated": "2026-12-17T18:45:14.689925"
+      "last_updated": "2026-12-17T22:37:05.966244"
     },
     "OTEX": {
       "ticker": "OTEX",
       "yahoo_ticker": "OTEX.TO",
-      "current_price": 30.350000381469727,
+      "current_price": 30.559999465942383,
       "baseline_price": 50.5,
       "dividends_since_baseline": 1.927,
-      "last_updated": "2026-12-17T18:45:15.791777"
+      "last_updated": "2026-12-17T22:37:06.871674"
     },
     "CAE": {
       "ticker": "CAE",
       "yahoo_ticker": "CAE.TO",
-      "current_price": 41.18000030517578,
+      "current_price": 41.439998626708984,
       "baseline_price": 38.58,
       "dividends_since_baseline": 0.0,
-      "last_updated": "2026-12-17T18:45:16.784378"
+      "last_updated": "2026-12-17T22:37:07.767608"
     },
     "NVDA": {
       "ticker": "NVDA",
       "yahoo_ticker": "NVDA",
-      "current_price": 137.25,
+      "current_price": 137.77000427246094,
       "baseline_price": 176.66,
       "dividends_since_baseline": 0.77,
-      "last_updated": "2026-12-17T18:45:17.850573"
+      "last_updated": "2026-12-17T22:37:08.702947"
     },
     "UNH": {
       "ticker": "UNH",
       "yahoo_ticker": "UNH",
-      "current_price": 345.4150085449219,
+      "current_price": 349.1600036621094,
       "baseline_price": 334.44,
       "dividends_since_baseline": 11.38,
-      "last_updated": "2026-12-17T18:45:19.069711"
+      "last_updated": "2026-12-17T22:37:09.713191"
     },
     "MSFT": {
       "ticker": "MSFT",
       "yahoo_ticker": "MSFT",
-      "current_price": 440.45001220703125,
+      "current_price": 439.20001220703125,
       "baseline_price": 516.96,
       "dividends_since_baseline": 4.62,
-      "last_updated": "2026-12-17T18:45:20.084188"
+      "last_updated": "2026-12-17T22:37:10.778866"
     },
     "BDX": {
       "ticker": "BDX",
       "yahoo_ticker": "BDX",
-      "current_price": 207.7449951171875,
+      "current_price": 207.3000030517578,
       "baseline_price": 186.03,
       "dividends_since_baseline": 5.035472,
-      "last_updated": "2026-12-17T18:45:21.359522"
+      "last_updated": "2026-12-17T22:37:12.049076"
     },
     "ORCL": {
       "ticker": "ORCL",
       "yahoo_ticker": "ORCL",
-      "current_price": 120.23999786376953,
+      "current_price": 120.01000213623047,
       "baseline_price": 307.31,
       "dividends_since_baseline": 2.5,
-      "last_updated": "2026-12-17T18:45:22.386565"
+      "last_updated": "2026-12-17T22:37:13.039239"
     },
     "ASML": {
       "ticker": "ASML",
       "yahoo_ticker": "ASML",
-      "current_price": 1396.5350341796875,
+      "current_price": 1396.199951171875,
       "baseline_price": 930.5,
       "dividends_since_baseline": 11.158,
-      "last_updated": "2026-12-17T18:45:23.365514"
+      "last_updated": "2026-12-17T22:37:13.988924"
     },
     "TSM": {
       "ticker": "TSM",
       "yahoo_ticker": "TSM",
-      "current_price": 355.489990234375,
+      "current_price": 357.07000732421875,
       "baseline_price": 264.16,
       "dividends_since_baseline": 4.913,
-      "last_updated": "2026-12-17T18:45:24.495323"
+      "last_updated": "2026-12-17T22:37:15.035298"
     },
     "SE": {
       "ticker": "SE",
       "yahoo_ticker": "SE",
-      "current_price": 72.30000305175781,
+      "current_price": 71.93000030517578,
       "baseline_price": 192.76,
       "dividends_since_baseline": 0.0,
-      "last_updated": "2026-12-17T18:45:25.352839"
+      "last_updated": "2026-12-17T22:37:15.736241"
     },
     "LVMUY": {
       "ticker": "LVMUY",
       "yahoo_ticker": "LVMUY",
-      "current_price": 77.55000305175781,
+      "current_price": 77.44999694824219,
       "baseline_price": 120.24,
       "dividends_since_baseline": 2.97,
-      "last_updated": "2026-12-17T18:45:26.337371"
+      "last_updated": "2026-12-17T22:37:16.540934"
     },
     "BAESY": {
       "ticker": "BAESY",
       "yahoo_ticker": "BAESY",
-      "current_price": 103.66000366210938,
+      "current_price": 103.83000183105469,
       "baseline_price": 105.24,
       "dividends_since_baseline": 2.732,
-      "last_updated": "2026-12-17T18:45:27.388419"
+      "last_updated": "2026-12-17T22:37:17.392287"
     },
     "DNNGY": {
       "ticker": "DNNGY",
       "yahoo_ticker": "DNNGY",
-      "current_price": 7.289999961853027,
+      "current_price": 7.320000171661377,
       "baseline_price": 10.66,
       "dividends_since_baseline": 0.0,
-      "last_updated": "2026-12-17T18:45:28.297152"
+      "last_updated": "2026-12-17T22:37:18.185425"
     }
   },
   "bitcoin": {
     "ticker": "BTC-CAD",
-    "current_price": 66545.7734375,
+    "current_price": 65953.96875,
     "baseline_price": 152032.05,
-    "last_updated": "2026-12-17T18:45:28.993558"
+    "last_updated": "2026-12-17T22:37:18.858455"
   },
-  "last_updated": "2026-12-17T18:45:09.768391"
+  "last_updated": "2026-12-17T22:37:01.927025"
 }
